@@ -30,7 +30,7 @@ Marketing technology, AI agents, and the operational reality behind both — fro
 
 ## About Rebecca
 
-Marketing executive. Builder. 12+ years running digital P&Ls across DTC, marketplace, and luxury retail — Snowe, Paravel, The Line, Net32, Deconic (Alexis Bittar, Carolee). Now building AI agent infrastructure for commerce and writing about what the shift actually looks like from the inside.
+Marketing executive. Builder. 12+ years running digital P&Ls across DTC, marketplace, and luxury retail — Snowe, Paravel, The Line, Net32, Deconic (Alexis Bittar). Now building AI agent infrastructure for commerce and writing about what the shift actually looks like from the inside.
 
 Currently: a digital and e-commerce executive and founder of [RRBC](https://rebeccaraebarton.com) — advising select brands on growth strategy, marketing architecture, and AI implementation for e-commerce.
 <br>
