@@ -15,6 +15,21 @@ Marketing technology, AI agents, and the operational reality behind both — fro
 
 ---
 
+## claude-marketing
+
+<a href="https://dgtldept.github.io/claude-marketing/"><img src="claude-marketing.svg" alt="Claude Marketing: browse the skills" height="34"></a>
+
+**[claude-marketing](https://github.com/dgtldept/claude-marketing)** holds 57 open-source Claude Code skills for marketers: scored Google Ads, Meta Ads, Klaviyo, GA4, Shopify, SEO and AEO/GEO audits. Agent Skills format; works with Cursor, Copilot, Gemini CLI.
+
+Add the marketplace once, then install a category or everything:
+
+```
+/plugin marketplace add dgtldept/claude-marketing
+/plugin install marketing-all@claude-marketing
+```
+
+[Browse the skill catalog](https://dgtldept.github.io/claude-marketing/) · [Read the companion essay](https://dgtldept.substack.com/p/the-marketing-expertise-layer-for-claude-code) · [Get the Complete Guide (free)](https://thatrebeccarae.kit.com/claude-marketing-guide)
+
 ## What's here
 
 **Open-source tools** built at the intersection of marketing operations and AI — the things that come from doing the work, not just writing about it.
